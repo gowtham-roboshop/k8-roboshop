@@ -40,19 +40,19 @@ spec:
         startupProbe:
           httpGet:
             path: /health
-            port: liveness-port
+            port: 8080
           failureThreshold: 30
           periodSeconds: 10
         livenessProbe:
           httpGet:
             path: /health
-            port: liveness-port
+            port: 8080
           failureThreshold: 3
           periodSeconds: 10
         readinessProbe:
           httpGet:
             path: /health
-            port: liveness-port
+            port: 8080
           failureThreshold: 3
           periodSeconds: 10
         envFrom:
