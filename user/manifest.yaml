@@ -13,7 +13,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: user
-  namespace: user
+  namespace: roboshop
   labels:
     project: roboshop
     component: user
@@ -36,7 +36,7 @@ spec:
       containers:
       - name: user
         image: gowtham330/user:1.0.0
-        port:
+        ports:
         - containerPort: 8080
         envFrom:
         - configMapRef:
