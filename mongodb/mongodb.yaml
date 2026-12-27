@@ -23,7 +23,7 @@ spec:
     spec:
       containers:
       - name: mongodb
-        image: joindevops/mongodb:1.0.0
+        image: gowtham330/mongodb:1.0.0
         resources:
           requests:
             cpu: "50m"
