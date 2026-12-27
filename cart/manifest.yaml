@@ -39,16 +39,16 @@ spec:
         image: gowtham330/cart:1.0.0
         ports:
         - conatinerPort: 8080
-      envFrom:
-      - configMapRef:
-          name: cart
-      resources:
-          requests:
-            cpu: "50m"
-            memory: "128Mi"
-          limits:
-            cpu: "75m"
-            memory: "256Mi"
+        envFrom:
+        - configMapRef:
+            name: cart
+        resources:
+            requests:
+              cpu: "50m"
+              memory: "128Mi"
+            limits:
+              cpu: "75m"
+              memory: "256Mi"
 
 ---
 
@@ -59,7 +59,6 @@ metadata:
   namespace: roboshop
 spec:
   selector:
-    selector:
     project: roboshop
     component: cart
     tier: backend
