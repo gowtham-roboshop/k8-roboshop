@@ -15,7 +15,6 @@ metadata:
   name: user
   namespace: user
   labels:
-    labels:
     project: roboshop
     component: user
     tier: backend
@@ -24,7 +23,6 @@ spec:
   replicas: 1
   selector: 
     matchLabels:
-      labels:
         project: roboshop
         component: user
         tier: backend
