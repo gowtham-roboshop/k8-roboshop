@@ -11,7 +11,7 @@ data:
 
 ---
 
-apiversion: apps/v1
+apiVersion: apps/v1
 kind: Deployment
 metadata: 
   name: cart
@@ -38,17 +38,17 @@ spec:
       - name: cart
         image: gowtham330/cart:1.0.0
         ports:
-        - conatinerPort: 8080
+        - containerPort: 8080
         envFrom:
         - configMapRef:
             name: cart
         resources:
-            requests:
-              cpu: "50m"
-              memory: "128Mi"
-            limits:
-              cpu: "75m"
-              memory: "256Mi"
+          requests:
+            cpu: "50m"
+            memory: "128Mi"
+          limits:
+            cpu: "75m"
+            memory: "256Mi"
 
 ---
 
